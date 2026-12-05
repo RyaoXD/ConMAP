@@ -1,0 +1,63 @@
+# IDE / VCS local
+.vscode/
+.git/
+
+# Python build / cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+conmap.egg-info/
+
+# Local backups
+/conmap/constants_backpack.py
+
+# Large model weights (keep small configs under model_files/)
+/model_files/Bio_ClinicalBERT/
+/model_files/*.npz
+/model_files/*.pth
+/model_files/*.bin
+
+# Data, checkpoints, experiment outputs
+/data/
+/checkpoints/
+/results/
+/check/
+
+# Local notes
+/ablation.md
+/data_problems.md
+/run_rebuttal.md
+
+# Result aggregation helpers
+/result2csv.py
+/experiment_results.csv
+
+# Ad-hoc / report-gen experiments
+/reportgen.py
+/reportgen.ipynb
+/reportgen_clear.py
+/test*.*
+/conmap/models/downstream/Untitled
+/visualize_attention_map.ipynb
+
+# Ablation / local-batch / machine-specific shell scripts
+/continue.sh
+/run_ablation_hyperparam.sh
+/run_abl_dpl.sh
+/run_abl_dpl_shuffled.sh
+/run_downstream.sh
+/run_downstream_2606_cuda0.sh
+/run_downstream_2606_cuda1.sh
+/run_classifier.sh
+/run_detector.sh
+/run_segmenter.sh
+/run_eval_classifier_auc.sh
+/run_zeroshot_chexpert5x200.sh
+
+# Local-only scripts (DDP env, rebuttal runners, DPL offset trials)
+/scripts/
+
+# Ablation / unit tests for local verification
+/conmap/tests/
